@@ -1,4 +1,5 @@
-````md
+---
+
 # 📝 Todo API
 
 A simple and lightweight RESTful API for managing Todo items. Built with **Node.js**, **Express**, and **MongoDB (Mongoose)**.
@@ -7,23 +8,23 @@ A simple and lightweight RESTful API for managing Todo items. Built with **Node.
 
 ## 🚀 Features
 
-- ✅ Create a new Todo  
-- 📋 Get all Todos  
-- 🔍 Get Todo by ID  
-- ✏️ Update Todo by ID  
-- ❌ Delete Todo by ID  
-- 🧩 MongoDB/Mongoose-based data modeling  
-- ⚙️ Environment config with `.env` support
+* ✅ Create a new Todo
+* 📋 Get all Todos
+* 🔍 Get Todo by ID
+* ✏️ Update Todo by ID
+* ❌ Delete Todo by ID
+* 🧩 MongoDB/Mongoose-based data modeling
+* ⚙️ Environment config with `.env` support
 
 ---
 
 ## 🛠️ Tech Stack
 
-- **Node.js**
-- **Express.js**
-- **MongoDB & Mongoose**
-- **dotenv** – environment variables
-- **nodemon** – auto-restarts server in development
+* **Node.js**
+* **Express.js**
+* **MongoDB & Mongoose**
+* **dotenv** – environment variables
+* **nodemon** – auto-restarts server in dev
 
 ---
 
@@ -31,9 +32,9 @@ A simple and lightweight RESTful API for managing Todo items. Built with **Node.
 
 ### ✅ Prerequisites
 
-- Node.js v18 or above
-- MongoDB (local or [MongoDB Atlas](https://www.mongodb.com/cloud/atlas))
-- npm
+* Node.js v18 or above
+* MongoDB (local or [MongoDB Atlas](https://www.mongodb.com/cloud/atlas))
+* npm
 
 ### 📥 Installation
 
@@ -41,7 +42,7 @@ A simple and lightweight RESTful API for managing Todo items. Built with **Node.
 git clone https://github.com/yourusername/todo-api.git
 cd todo-api
 npm install
-````
+```
 
 ### 🧾 Environment Setup
 
@@ -157,3 +158,4 @@ This project is licensed under the **ISC License**.
 * Easily extendable with authentication, pagination, or frontend integration.
 
 ---
+
